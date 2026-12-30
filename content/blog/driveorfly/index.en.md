@@ -23,3 +23,4 @@ Since the beginning of 2023, we have added another bonus. We support the renunci
 
 We are aware that the sense of this regulation can be questioned. What do we achieve with those who do not undertake long journeys even without the regulation? And aren't there trips where the airplane would be a more ecological alternative than a long trip in a car? Could the rule be applied to large companies, where bonuses are no longer granted purely on the basis of trust? Despite these questions, we are convinced that we are sending out an important signal with this offer and hopefully encouraging not only our employees, but everyone who learns about the model, to act in an ecologically sustainable manner.
 
+U﻿pdate 2026-12-31: the action was a real success. Over the years half of our staff used the option for 3 additonal days of vacation. In 2027 we will stop this offer in favor of other measure to support sustainability in our company.
